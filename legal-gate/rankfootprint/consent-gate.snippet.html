@@ -1,0 +1,77 @@
+<!--
+  PROPOSED: replace unconditional GA4 head tags across rankfootprint.com / maps-rank-tracker.
+  Keep measurement ID G-ZB0BKNS2XN. Do not add AdSense until gated + policy updated.
+  Same conservative pattern as Moonlit Windows.
+-->
+<style>
+  #rf-consent { position: fixed; z-index: 9999; left: 0; right: 0; bottom: 0; background: #0b3d5c; color: #fff; padding: 1rem 1.25rem; font: 15px/1.4 system-ui, sans-serif; }
+  #rf-consent[hidden] { display: none !important; }
+  #rf-consent .rf-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  #rf-consent button { min-width: 8rem; padding: .6rem 1rem; font: inherit; cursor: pointer; border: 1px solid #fff; }
+  #rf-consent button[data-action="accept"] { background: #fff; color: #0b3d5c; }
+  #rf-consent button[data-action="reject"] { background: transparent; color: #fff; }
+  #rf-cookie-settings { position: fixed; right: 1rem; bottom: 1rem; z-index: 9998; }
+</style>
+<div id="rf-consent" role="dialog" aria-modal="true" aria-labelledby="rf-consent-title" hidden>
+  <p id="rf-consent-title"><strong>Analytics cookies</strong></p>
+  <p>We use Google Analytics only if you Accept. Reject keeps it off. Change anytime via Cookie settings.</p>
+  <div class="rf-actions">
+    <button type="button" data-action="reject">Reject</button>
+    <button type="button" data-action="accept">Accept</button>
+  </div>
+</div>
+<p id="rf-cookie-settings"><button type="button" data-action="settings">Cookie settings</button></p>
+<script>
+(function () {
+  var GA_ID = 'G-ZB0BKNS2XN';
+  var KEY = 'rf_consent_v1';
+  var banner = document.getElementById('rf-consent');
+  function gpcDenied() { try { return navigator.globalPrivacyControl === true; } catch (e) { return false; } }
+  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function write(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function deny() {
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('consent', 'default', {
+      ad_storage: 'denied', analytics_storage: 'denied',
+      ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500
+    });
+  }
+  function enable() {
+    if (window.__rfTagsLoaded) return;
+    window.__rfTagsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('consent', 'update', {
+      ad_storage: 'denied', analytics_storage: 'granted',
+      ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA_ID, { page_location: location.origin + location.pathname });
+  }
+  function show() { banner.hidden = false; }
+  function hide() { banner.hidden = true; }
+  function apply(state) {
+    if (state === 'accepted') { enable(); hide(); } else { deny(); hide(); }
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-action]');
+    if (!t) return;
+    var a = t.getAttribute('data-action');
+    if (a === 'accept') { write('accepted'); apply('accepted'); }
+    if (a === 'reject') { write('rejected'); apply('rejected'); }
+    if (a === 'settings') { show(); }
+  });
+  deny();
+  if (gpcDenied()) { write('rejected'); apply('rejected'); return; }
+  var existing = read();
+  if (existing === 'accepted' || existing === 'rejected') apply(existing);
+  else show();
+})();
+</script>

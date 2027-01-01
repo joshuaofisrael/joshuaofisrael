@@ -1,0 +1,81 @@
+Privacy Policy – RankFootprint
+RankFootprint
+Guides
+Free tools
+About
+Contact
+Privacy Policy
+Last updated 22 December 2026
+Joshua Israel Ventures LLC, a Florida limited liability company, operates RankFootprint and respects your privacy.
+What we collect
+If you use the contact form, we receive the name, email address, and message you submit. Free tools on this site run in your browser. Checklist ticks are stored in local storage on your device and are not sent to us.
+How we use it
+We use contact-form details to reply to you and to handle correction or privacy requests. We do not sell personal information.
+Sharing
+We use service providers who help us run the site: Cloudflare (hosting, DNS, and privacy-focused analytics), GitHub Pages where applicable, Google Analytics, and FormSubmit (formsubmit.co), which delivers contact-form submissions to our email inbox. We share data otherwise only where law requires.
+Analytics
+We use Cloudflare Web Analytics to count page views and measure site performance. It is privacy-focused: it sets no cookies, does not use local storage, does not fingerprint you or track you across sites, and does not collect personal information such as your IP address for tracking. See Cloudflare's privacy policy for details.
+Google Analytics
+We use Google Analytics 4 (measurement ID G-ZB0BKNS2XN), a service of Google LLC, to understand how visitors use this site. Google Analytics may set cookies such as
+_ga
+and
+_ga_*
+and collect information such as pages viewed, referring site, device and browser type, and an approximate location derived from IP address. See
+How Google uses information from sites that use its services
+. You can opt out with the
+Google Analytics opt-out browser add-on
+.
+Advertising
+This site is designed so it can carry advertising, including Google AdSense, in the future. If ads are enabled, Google and other vendors may use cookies to serve ads based on visits to this and other sites. You can manage Google ad personalization in
+Google Ads Settings
+. Until ads are enabled, we do not load advertising tags.
+Cookies and local storage
+We use Google Analytics cookies (
+_ga
+,
+_ga_*
+) as described above. The GBP checklist stores progress in your browser's local storage. We do not set account or billing cookies.
+Your choices
+You can ask us to access or delete contact-form data through the
+contact form
+. You can clear checklist progress by clearing site data in your browser.
+Governing law
+This policy is governed by Florida law.
+© 2026 Joshua Israel Ventures LLC. All rights reserved. RankFootprint is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.
+Guides:
+GBP categories
+·
+Fix GBP suspensions
+·
+Service-area vs storefront
+·
+NAP citation cleanup
+·
+Local 3-pack ranking factors
+·
+Review strategy
+Free tools:
+GBP optimization & suspension-recovery checklist
+·
+Citation & review-link generator
+·
+Grid scan planner
+About:
+RankFootprint is a free reference and tools site on Google Business Profile, local pack ranking, citations, reviews, and suspension recovery. It is operated by Joshua Israel Ventures LLC.
+About
+·
+Editorial policy
+·
+Privacy
+·
+Contact
+·
+Terms
+·
+Disclaimer
+·
+Image policy
+Need more help with local SEO or Google Business Profile optimization?
+Contact us
+.
+RankFootprint is not affiliated with or endorsed by Google. Guides are general information, not a ranking guarantee. © 2026 Joshua Israel Ventures LLC.

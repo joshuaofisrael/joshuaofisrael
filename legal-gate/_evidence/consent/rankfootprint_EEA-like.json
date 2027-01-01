@@ -1,0 +1,1222 @@
+{
+  "site": "rankfootprint",
+  "context": "EEA-like",
+  "phases": {
+    "first_load": {
+      "url": "https://rankfootprint.com/",
+      "navError": null,
+      "consentUI": {
+        "title": "Google Business Profile Guides and Free Local SEO Tools | RankFootprint",
+        "hasBanner": false,
+        "bannerText": "",
+        "buttons": [],
+        "allButtonsSample": [
+          {
+            "idx": 0,
+            "tag": "A",
+            "id": "",
+            "className": "brand",
+            "text": "RankFootprint",
+            "aria": ""
+          },
+          {
+            "idx": 1,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Guides",
+            "aria": ""
+          },
+          {
+            "idx": 2,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Free tools",
+            "aria": ""
+          },
+          {
+            "idx": 3,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "About",
+            "aria": ""
+          },
+          {
+            "idx": 4,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Contact",
+            "aria": ""
+          },
+          {
+            "idx": 5,
+            "tag": "A",
+            "id": "",
+            "className": "btn",
+            "text": "Browse the guides",
+            "aria": ""
+          },
+          {
+            "idx": 6,
+            "tag": "A",
+            "id": "",
+            "className": "btn",
+            "text": "Open the free tools",
+            "aria": ""
+          },
+          {
+            "idx": 7,
+            "tag": "A",
+            "id": "",
+            "className": "image-policy-link",
+            "text": "Image policy",
+            "aria": ""
+          },
+          {
+            "idx": 8,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Fix a GBP suspension",
+            "aria": ""
+          },
+          {
+            "idx": 9,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Choose GBP categories",
+            "aria": ""
+          },
+          {
+            "idx": 10,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Service-area vs storefront rules",
+            "aria": ""
+          },
+          {
+            "idx": 11,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Clean up NAP citations",
+            "aria": ""
+          },
+          {
+            "idx": 12,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Local 3-pack ranking factors",
+            "aria": ""
+          },
+          {
+            "idx": 13,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Review strategy",
+            "aria": ""
+          },
+          {
+            "idx": 14,
+            "tag": "A",
+            "id": "",
+            "className": "image-policy-link",
+            "text": "Image policy",
+            "aria": ""
+          },
+          {
+            "idx": 15,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Open the checklist",
+            "aria": ""
+          },
+          {
+            "idx": 16,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Open the generator",
+            "aria": ""
+          },
+          {
+            "idx": 17,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Open the planner",
+            "aria": ""
+          },
+          {
+            "idx": 18,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "contact form",
+            "aria": ""
+          },
+          {
+            "idx": 19,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "editorial policy",
+            "aria": ""
+          },
+          {
+            "idx": 20,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why isn't my business showing on Google Maps?",
+            "aria": ""
+          },
+          {
+            "idx": 21,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why did my ranking drop?",
+            "aria": ""
+          },
+          {
+            "idx": 22,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why is a competitor outranking me?",
+            "aria": ""
+          },
+          {
+            "idx": 23,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why rankings change across town",
+            "aria": ""
+          },
+          {
+            "idx": 24,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why my own search looks different",
+            "aria": ""
+          },
+          {
+            "idx": 25,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP categories",
+            "aria": ""
+          },
+          {
+            "idx": 26,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Fix GBP suspensions",
+            "aria": ""
+          },
+          {
+            "idx": 27,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Service-area vs storefront",
+            "aria": ""
+          },
+          {
+            "idx": 28,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "NAP citation cleanup",
+            "aria": ""
+          },
+          {
+            "idx": 29,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Local 3-pack ranking factors",
+            "aria": ""
+          }
+        ]
+      },
+      "storage": {
+        "cookies": [
+          {
+            "name": "_ga_ZB0BKNS2XN",
+            "domain": ".rankfootprint.com",
+            "value": "GS2.1.s1798771202$o1$g0$t1798771202$j60$"
+          },
+          {
+            "name": "_ga",
+            "domain": ".rankfootprint.com",
+            "value": "GA1.1.315235300.1798771203"
+          }
+        ],
+        "localStorage": {}
+      },
+      "requests": {
+        "total": 10,
+        "nonessentialCount": 5,
+        "nonessentialHosts": [
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com",
+          "www.google-analytics.com",
+          "cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1v9285405862za208zd9285405862xf1&_p=1798771202754&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=315235300.1798771203&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=1&tag_exp=115616985~115938465~115938468~120385423~121049589~125040403~125040411&sid=1798771202&sct=1&seg=0&dl=https%3A%2F%2Frankfootprint.com%2F&dt=Google%20Business%20Profile%20Guides%20and%20Free%20Local%20SEO%20Tools%20%7C%20RankFootprint&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=269",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      }
+    },
+    "after_reject": {
+      "click": null,
+      "storage": {
+        "cookies": [
+          {
+            "name": "_ga",
+            "domain": ".rankfootprint.com",
+            "value": "GA1.1.315235300.1798771203"
+          },
+          {
+            "name": "_ga_ZB0BKNS2XN",
+            "domain": ".rankfootprint.com",
+            "value": "GS2.1.s1798771202$o1$g1$t1798771209$j53$"
+          }
+        ],
+        "localStorage": {}
+      },
+      "requests": {
+        "total": 11,
+        "nonessentialCount": 6,
+        "nonessentialHosts": [
+          "www.google-analytics.com",
+          "cloudflareinsights.com",
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1v9285405862za200zd9285405862xf1&_p=1798771202754&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=315235300.1798771203&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=2&tag_exp=115616985~115938465~115938468~120385423~121049589~125040403~125040411&sid=1798771202&sct=1&seg=0&dl=https%3A%2F%2Frankfootprint.com%2F&dt=Google%20Business%20Profile%20Guides%20and%20Free%20Local%20SEO%20Tools%20%7C%20RankFootprint&_tu=AAAAAAg&en=user_engagement&_et=6736&tfd=7008",
+          "https://cloudflareinsights.com/cdn-cgi/rum",
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      },
+      "consentUI": {
+        "title": "Google Business Profile Guides and Free Local SEO Tools | RankFootprint",
+        "hasBanner": false,
+        "bannerText": "",
+        "buttons": [],
+        "allButtonsSample": [
+          {
+            "idx": 0,
+            "tag": "A",
+            "id": "",
+            "className": "brand",
+            "text": "RankFootprint",
+            "aria": ""
+          },
+          {
+            "idx": 1,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Guides",
+            "aria": ""
+          },
+          {
+            "idx": 2,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Free tools",
+            "aria": ""
+          },
+          {
+            "idx": 3,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "About",
+            "aria": ""
+          },
+          {
+            "idx": 4,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Contact",
+            "aria": ""
+          },
+          {
+            "idx": 5,
+            "tag": "A",
+            "id": "",
+            "className": "btn",
+            "text": "Browse the guides",
+            "aria": ""
+          },
+          {
+            "idx": 6,
+            "tag": "A",
+            "id": "",
+            "className": "btn",
+            "text": "Open the free tools",
+            "aria": ""
+          },
+          {
+            "idx": 7,
+            "tag": "A",
+            "id": "",
+            "className": "image-policy-link",
+            "text": "Image policy",
+            "aria": ""
+          },
+          {
+            "idx": 8,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Fix a GBP suspension",
+            "aria": ""
+          },
+          {
+            "idx": 9,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Choose GBP categories",
+            "aria": ""
+          },
+          {
+            "idx": 10,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Service-area vs storefront rules",
+            "aria": ""
+          },
+          {
+            "idx": 11,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Clean up NAP citations",
+            "aria": ""
+          },
+          {
+            "idx": 12,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Local 3-pack ranking factors",
+            "aria": ""
+          },
+          {
+            "idx": 13,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Review strategy",
+            "aria": ""
+          },
+          {
+            "idx": 14,
+            "tag": "A",
+            "id": "",
+            "className": "image-policy-link",
+            "text": "Image policy",
+            "aria": ""
+          },
+          {
+            "idx": 15,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Open the checklist",
+            "aria": ""
+          },
+          {
+            "idx": 16,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Open the generator",
+            "aria": ""
+          },
+          {
+            "idx": 17,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Open the planner",
+            "aria": ""
+          },
+          {
+            "idx": 18,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "contact form",
+            "aria": ""
+          },
+          {
+            "idx": 19,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "editorial policy",
+            "aria": ""
+          },
+          {
+            "idx": 20,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why isn't my business showing on Google Maps?",
+            "aria": ""
+          },
+          {
+            "idx": 21,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why did my ranking drop?",
+            "aria": ""
+          },
+          {
+            "idx": 22,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why is a competitor outranking me?",
+            "aria": ""
+          },
+          {
+            "idx": 23,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why rankings change across town",
+            "aria": ""
+          },
+          {
+            "idx": 24,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Why my own search looks different",
+            "aria": ""
+          },
+          {
+            "idx": 25,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP categories",
+            "aria": ""
+          },
+          {
+            "idx": 26,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Fix GBP suspensions",
+            "aria": ""
+          },
+          {
+            "idx": 27,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Service-area vs storefront",
+            "aria": ""
+          },
+          {
+            "idx": 28,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "NAP citation cleanup",
+            "aria": ""
+          },
+          {
+            "idx": 29,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Local 3-pack ranking factors",
+            "aria": ""
+          }
+        ]
+      }
+    },
+    "after_accept": {
+      "click": null,
+      "storage": {
+        "cookies": [
+          {
+            "name": "_ga",
+            "domain": ".rankfootprint.com",
+            "value": "GA1.1.1184117199.1798771213"
+          },
+          {
+            "name": "_ga_ZB0BKNS2XN",
+            "domain": ".rankfootprint.com",
+            "value": "GS2.1.s1798771212$o1$g1$t1798771220$j52$"
+          }
+        ],
+        "localStorage": {}
+      },
+      "requests": {
+        "total": 19,
+        "nonessentialCount": 11,
+        "nonessentialHosts": [
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com",
+          "www.google-analytics.com",
+          "cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1v9285405862za208zd9285405862xf1&_p=1798771212892&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1184117199.1798771213&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=1&tag_exp=115938465~115938468~120385422~121049589~125040403~125040411&sid=1798771212&sct=1&seg=0&dl=https%3A%2F%2Frankfootprint.com%2F&dt=Google%20Business%20Profile%20Guides%20and%20Free%20Local%20SEO%20Tools%20%7C%20RankFootprint&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=299",
+          "https://cloudflareinsights.com/cdn-cgi/rum",
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1v9285405862za200zd9285405862xf1&_p=1798771212892&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1184117199.1798771213&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=2&tag_exp=115938465~115938468~120385422~121049589~125040403~125040411&sid=1798771212&sct=1&seg=0&dl=https%3A%2F%2Frankfootprint.com%2F&dt=Google%20Business%20Profile%20Guides%20and%20Free%20Local%20SEO%20Tools%20%7C%20RankFootprint&_tu=AAAAAAg&en=user_engagement&_et=7233&tfd=7534",
+          "https://cloudflareinsights.com/cdn-cgi/rum",
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      },
+      "consentUI": {
+        "title": "How proximity, relevance, and prominence work in the local 3-pack | RankFootprint",
+        "hasBanner": false,
+        "bannerText": "",
+        "buttons": [],
+        "allButtonsSample": [
+          {
+            "idx": 0,
+            "tag": "A",
+            "id": "",
+            "className": "brand",
+            "text": "RankFootprint",
+            "aria": ""
+          },
+          {
+            "idx": 1,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Guides",
+            "aria": ""
+          },
+          {
+            "idx": 2,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Free tools",
+            "aria": ""
+          },
+          {
+            "idx": 3,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "About",
+            "aria": ""
+          },
+          {
+            "idx": 4,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Contact",
+            "aria": ""
+          },
+          {
+            "idx": 5,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Tips to improve your local ranking on Google",
+            "aria": ""
+          },
+          {
+            "idx": 6,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Relevance: does Google understand the business?",
+            "aria": ""
+          },
+          {
+            "idx": 7,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Distance and proximity: the factor you cannot edit",
+            "aria": ""
+          },
+          {
+            "idx": 8,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Prominence: how well known the business is",
+            "aria": ""
+          },
+          {
+            "idx": 9,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "How the three factors interact on one search",
+            "aria": ""
+          },
+          {
+            "idx": 10,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "A practical order of work",
+            "aria": ""
+          },
+          {
+            "idx": 11,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "primary vs secondary categories",
+            "aria": ""
+          },
+          {
+            "idx": 12,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why rankings change across town",
+            "aria": ""
+          },
+          {
+            "idx": 13,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why your own search looks different",
+            "aria": ""
+          },
+          {
+            "idx": 14,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "service-area vs storefront rules",
+            "aria": ""
+          },
+          {
+            "idx": 15,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "the review strategy guide",
+            "aria": ""
+          },
+          {
+            "idx": 16,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "NAP citation cleanup",
+            "aria": ""
+          },
+          {
+            "idx": 17,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "suspension recovery",
+            "aria": ""
+          },
+          {
+            "idx": 18,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Whitespark Local Search Ranking Factors",
+            "aria": ""
+          },
+          {
+            "idx": 19,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP checklist",
+            "aria": ""
+          },
+          {
+            "idx": 20,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why a competitor outranks you",
+            "aria": ""
+          },
+          {
+            "idx": 21,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why a ranking drops",
+            "aria": ""
+          },
+          {
+            "idx": 22,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "how often to check rankings",
+            "aria": ""
+          },
+          {
+            "idx": 23,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP categories",
+            "aria": ""
+          },
+          {
+            "idx": 24,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Fix GBP suspensions",
+            "aria": ""
+          },
+          {
+            "idx": 25,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Service-area vs storefront",
+            "aria": ""
+          },
+          {
+            "idx": 26,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "NAP citation cleanup",
+            "aria": ""
+          },
+          {
+            "idx": 27,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Local 3-pack ranking factors",
+            "aria": ""
+          },
+          {
+            "idx": 28,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Review strategy",
+            "aria": ""
+          },
+          {
+            "idx": 29,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP optimization & suspension-recovery checklist",
+            "aria": ""
+          }
+        ]
+      }
+    },
+    "after_withdraw": {
+      "openSettings": null,
+      "rejectAgain": null,
+      "storage": {
+        "cookies": [
+          {
+            "name": "_ga",
+            "domain": ".rankfootprint.com",
+            "value": "GA1.1.1184117199.1798771213"
+          },
+          {
+            "name": "_ga_ZB0BKNS2XN",
+            "domain": ".rankfootprint.com",
+            "value": "GS2.1.s1798771212$o1$g1$t1798771224$j48$"
+          }
+        ],
+        "localStorage": {}
+      },
+      "requests": {
+        "total": 10,
+        "nonessentialCount": 7,
+        "nonessentialHosts": [
+          "www.google-analytics.com",
+          "cloudflareinsights.com",
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1v9285405862za208zd9285405862xf1&_p=1798771220256&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1184117199.1798771213&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=1&tag_exp=115938466~115938469~119404697~120385423~121049589~125040403~125040411&sid=1798771212&sct=1&seg=1&dl=https%3A%2F%2Frankfootprint.com%2Fhelp%2Fhow-to-rank-higher-in-the-local-map-pack&dt=How%20proximity%2C%20relevance%2C%20and%20prominence%20work%20in%20the%20local%203-pack%20%7C%20RankFootprint&en=page_view&tfd=4303",
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1v9285405862za200zd9285405862xf1&_p=1798771220256&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1184117199.1798771213&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=2&tag_exp=115938466~115938469~119404697~120385423~121049589~125040403~125040411&sid=1798771212&sct=1&seg=1&dl=https%3A%2F%2Frankfootprint.com%2Fhelp%2Fhow-to-rank-higher-in-the-local-map-pack&dt=How%20proximity%2C%20relevance%2C%20and%20prominence%20work%20in%20the%20local%203-pack%20%7C%20RankFootprint&_tu=AAAAAAg&en=user_engagement&_et=4170&tfd=4305",
+          "https://cloudflareinsights.com/cdn-cgi/rum",
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      },
+      "consentUI": {
+        "title": "How proximity, relevance, and prominence work in the local 3-pack | RankFootprint",
+        "hasBanner": false,
+        "bannerText": "",
+        "buttons": [],
+        "allButtonsSample": [
+          {
+            "idx": 0,
+            "tag": "A",
+            "id": "",
+            "className": "brand",
+            "text": "RankFootprint",
+            "aria": ""
+          },
+          {
+            "idx": 1,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Guides",
+            "aria": ""
+          },
+          {
+            "idx": 2,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Free tools",
+            "aria": ""
+          },
+          {
+            "idx": 3,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "About",
+            "aria": ""
+          },
+          {
+            "idx": 4,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Contact",
+            "aria": ""
+          },
+          {
+            "idx": 5,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Tips to improve your local ranking on Google",
+            "aria": ""
+          },
+          {
+            "idx": 6,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Relevance: does Google understand the business?",
+            "aria": ""
+          },
+          {
+            "idx": 7,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Distance and proximity: the factor you cannot edit",
+            "aria": ""
+          },
+          {
+            "idx": 8,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Prominence: how well known the business is",
+            "aria": ""
+          },
+          {
+            "idx": 9,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "How the three factors interact on one search",
+            "aria": ""
+          },
+          {
+            "idx": 10,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "A practical order of work",
+            "aria": ""
+          },
+          {
+            "idx": 11,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "primary vs secondary categories",
+            "aria": ""
+          },
+          {
+            "idx": 12,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why rankings change across town",
+            "aria": ""
+          },
+          {
+            "idx": 13,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why your own search looks different",
+            "aria": ""
+          },
+          {
+            "idx": 14,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "service-area vs storefront rules",
+            "aria": ""
+          },
+          {
+            "idx": 15,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "the review strategy guide",
+            "aria": ""
+          },
+          {
+            "idx": 16,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "NAP citation cleanup",
+            "aria": ""
+          },
+          {
+            "idx": 17,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "suspension recovery",
+            "aria": ""
+          },
+          {
+            "idx": 18,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Whitespark Local Search Ranking Factors",
+            "aria": ""
+          },
+          {
+            "idx": 19,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP checklist",
+            "aria": ""
+          },
+          {
+            "idx": 20,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why a competitor outranks you",
+            "aria": ""
+          },
+          {
+            "idx": 21,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "why a ranking drops",
+            "aria": ""
+          },
+          {
+            "idx": 22,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "how often to check rankings",
+            "aria": ""
+          },
+          {
+            "idx": 23,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP categories",
+            "aria": ""
+          },
+          {
+            "idx": 24,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Fix GBP suspensions",
+            "aria": ""
+          },
+          {
+            "idx": 25,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Service-area vs storefront",
+            "aria": ""
+          },
+          {
+            "idx": 26,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "NAP citation cleanup",
+            "aria": ""
+          },
+          {
+            "idx": 27,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Local 3-pack ranking factors",
+            "aria": ""
+          },
+          {
+            "idx": 28,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "Review strategy",
+            "aria": ""
+          },
+          {
+            "idx": 29,
+            "tag": "A",
+            "id": "",
+            "className": "",
+            "text": "GBP optimization & suspension-recovery checklist",
+            "aria": ""
+          }
+        ]
+      }
+    }
+  },
+  "pageScripts": {
+    "https://rankfootprint.com/": {
+      "scriptSrcs": [
+        "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "inlineHasGtag": true,
+      "firstLoadNonessential": {
+        "total": 10,
+        "nonessentialCount": 5,
+        "nonessentialHosts": [
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com",
+          "www.google-analytics.com",
+          "cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://www.google-analytics.com/g/collect?v=2&tid=G-ZB0BKNS2XN&gtm=45je6cg1h1v9285405862za208zd9285405862xf1&_p=1798771227827&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=2057291694.1798771228&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=6.12.120&uaw=0&ul=de-de&_s=1&tag_exp=115938466~115938469~119404697~120385422~121049589~125040403~125040411&sid=1798771227&sct=1&seg=0&dl=https%3A%2F%2Frankfootprint.com%2F&dt=Google%20Business%20Profile%20Guides%20and%20Free%20Local%20SEO%20Tools%20%7C%20RankFootprint&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=360",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      }
+    },
+    "https://rankfootprint.com/help/how-to-rank-higher-in-the-local-map-pack": {
+      "scriptSrcs": [
+        "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "inlineHasGtag": true,
+      "firstLoadNonessential": {
+        "total": 7,
+        "nonessentialCount": 4,
+        "nonessentialHosts": [
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com",
+          "cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      }
+    },
+    "https://rankfootprint.com/tools/gbp-optimization-checklist": {
+      "scriptSrcs": [
+        "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "inlineHasGtag": true,
+      "firstLoadNonessential": {
+        "total": 7,
+        "nonessentialCount": 4,
+        "nonessentialHosts": [
+          "www.googletagmanager.com",
+          "static.cloudflareinsights.com",
+          "cloudflareinsights.com"
+        ],
+        "nonessentialSample": [
+          "https://www.googletagmanager.com/gtag/js?id=G-ZB0BKNS2XN",
+          "https://static.cloudflareinsights.com/beacon.min.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "https://cloudflareinsights.com/cdn-cgi/rum"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+asset,original source,terms URL,terms date checked,attribution,author,use rights claimed,proof found
+Night Windows gallery illustrations (moonlitwindows.com/assets/*-moon*.jpg etc.),Generative image tools + Moonlit editorial edit,https://moonlitwindows.com/image-policy/,2027-01-01,Source link to image policy,Moonlit Windows Editorial / Joshua Israel Ventures LLC,Site display + paid print fulfilment claimed via terms,none found in public repo (tool ToS + commercial print grant not attached)
+Moonlit guide example imagery drawn from Night Windows series,Same as above,https://moonlitwindows.com/image-policy/,2027-01-01,Source link,Moonlit Windows Editorial,Editorial illustration,same — no tool license file published
+RankFootprint OG/logo SVG assets,Appears first-party (rankfootprint.com/assets),https://rankfootprint.com/image-policy/,2027-01-01,Site image policy,Joshua Israel Ventures LLC,Site UI,first-party assumption only — no separate license file reviewed
+Google Fonts (moonlitwindows),Google Fonts,https://fonts.google.com/,2027-01-01,n/a,Google,Font files served to browsers (IP shared),standard Google Fonts access; not a content license for article text
+FormSubmit processor,formsubmit.co,https://formsubmit.co/,2027-01-01,n/a,FormSubmit,Form relay of order/contact PII,processor ToS not archived in-repo this sprint
+Print partner (unnamed on site),Unknown third party,n/a,2027-01-01,n/a,Unknown,Produce/ship physical prints,none found — owner must supply agreement
+Cloudflare Web Analytics beacon,Cloudflare,https://www.cloudflare.com/privacypolicy/,2027-01-01,n/a,Cloudflare,Aggregate analytics,public policy link only
+GA4 / AdSense tags,Google,https://policies.google.com/technologies/partner-sites,2027-01-01,n/a,Google,Analytics/ads per Google terms,tags live; portfolio consent gate proposed
+SerpApi Maps data (RankFootprint worker described in repo README),SerpApi,https://serpapi.com/,2027-01-01,n/a,SerpApi,Maps rank scan product (repo),commercial API terms not archived here; paid feature hold recommended until reviewed
