@@ -1,0 +1,58 @@
+[
+  {
+    "site": "moonlitwindows",
+    "url": "https://moonlitwindows.com/",
+    "violationCount": 2,
+    "ids": [
+      "moderate:landmark-one-main",
+      "moderate:region"
+    ]
+  },
+  {
+    "site": "moonlitwindows",
+    "url": "https://moonlitwindows.com/guides/hanging-heavy-frames/",
+    "violationCount": 2,
+    "ids": [
+      "moderate:landmark-one-main",
+      "moderate:region"
+    ]
+  },
+  {
+    "site": "moonlitwindows",
+    "url": "https://moonlitwindows.com/pieces/moonlit-alpine-meadow",
+    "violationCount": 2,
+    "ids": [
+      "moderate:landmark-one-main",
+      "moderate:region"
+    ]
+  },
+  {
+    "site": "moonlitwindows",
+    "url": "https://moonlitwindows.com/privacy",
+    "violationCount": 2,
+    "ids": [
+      "moderate:landmark-one-main",
+      "moderate:region"
+    ]
+  },
+  {
+    "site": "rankfootprint",
+    "url": "https://rankfootprint.com/",
+    "violationCount": 1,
+    "ids": [
+      "moderate:region"
+    ]
+  },
+  {
+    "site": "rankfootprint",
+    "url": "https://rankfootprint.com/privacy",
+    "violationCount": 0,
+    "ids": []
+  },
+  {
+    "site": "rankfootprint",
+    "url": "https://rankfootprint.com/tools/gbp-optimization-checklist",
+    "violationCount": 0,
+    "ids": []
+  }
+]

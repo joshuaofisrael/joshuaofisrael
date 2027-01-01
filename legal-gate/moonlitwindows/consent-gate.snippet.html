@@ -1,0 +1,109 @@
+<!--
+  PROPOSED: replace unconditional GA4 + AdSense <head> tags sitewide.
+  Keep IDs: G-663R8VD62L and ca-pub-5681559774142917 / ads.txt unchanged.
+  Conservative approach: do not fetch gtag.js or adsbygoogle.js until Accept.
+  Treat Reject and Sec-GPC:1 as deny. Equal Accept/Reject. Persistent Cookie settings.
+  Unresolved for Joshua: Google-certified CMP if personalized ads are served in EEA/UK/CH;
+  until then serve non-personalized ads only after consent (or withhold ads in those regions).
+  Real geo-IP cannot be simulated in our Playwright suite — verify with geo after deploy.
+-->
+<style>
+  #mw-consent { position: fixed; z-index: 9999; left: 0; right: 0; bottom: 0; background: #111; color: #f5f5f5; padding: 1rem 1.25rem; font: 15px/1.4 system-ui, sans-serif; }
+  #mw-consent[hidden] { display: none !important; }
+  #mw-consent .mw-consent-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  #mw-consent button { min-width: 8rem; padding: .6rem 1rem; font: inherit; cursor: pointer; border: 1px solid #f5f5f5; }
+  #mw-consent button[data-action="accept"] { background: #f5f5f5; color: #111; }
+  #mw-consent button[data-action="reject"] { background: transparent; color: #f5f5f5; }
+  #mw-cookie-settings { position: fixed; right: 1rem; bottom: 1rem; z-index: 9998; }
+</style>
+<div id="mw-consent" role="dialog" aria-modal="true" aria-labelledby="mw-consent-title" hidden>
+  <p id="mw-consent-title"><strong>Cookies and ads</strong></p>
+  <p>We use Google Analytics and Google AdSense only if you Accept. Reject keeps them off. You can change this anytime via Cookie settings.</p>
+  <div class="mw-consent-actions">
+    <button type="button" data-action="reject">Reject</button>
+    <button type="button" data-action="accept">Accept</button>
+  </div>
+</div>
+<p id="mw-cookie-settings"><button type="button" data-action="settings">Cookie settings</button></p>
+<script>
+(function () {
+  var GA_ID = 'G-663R8VD62L';
+  var ADS_CLIENT = 'ca-pub-5681559774142917';
+  var KEY = 'mw_consent_v1';
+  var banner = document.getElementById('mw-consent');
+
+  function gpcDenied() {
+    try { return navigator.globalPrivacyControl === true; } catch (e) { return false; }
+  }
+  function read() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function write(v) {
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+  }
+  function loadScript(src, attrs) {
+    var s = document.createElement('script');
+    s.src = src; s.async = true;
+    if (attrs) Object.keys(attrs).forEach(function (k) { s.setAttribute(k, attrs[k]); });
+    document.head.appendChild(s);
+    return s;
+  }
+  function enableTags() {
+    if (window.__mwTagsLoaded) return;
+    window.__mwTagsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      analytics_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted'
+    });
+    loadScript('https://www.googletagmanager.com/gtag/js?id=' + GA_ID);
+    gtag('js', new Date());
+    // Strip query strings from page_location (personal fields / tokens)
+    gtag('config', GA_ID, {
+      anonymize_ip: true,
+      page_location: location.origin + location.pathname
+    });
+    loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADS_CLIENT, {
+      crossorigin: 'anonymous'
+    });
+  }
+  function denyTags() {
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      analytics_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    // Do not fetch gtag.js or adsbygoogle.js
+  }
+  function show() { banner.hidden = false; }
+  function hide() { banner.hidden = true; }
+  function apply(state) {
+    if (state === 'accepted') { enableTags(); hide(); }
+    else { denyTags(); hide(); }
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-action]');
+    if (!t) return;
+    var a = t.getAttribute('data-action');
+    if (a === 'accept') { write('accepted'); apply('accepted'); }
+    if (a === 'reject') { write('rejected'); apply('rejected'); }
+    if (a === 'settings') { show(); }
+  });
+
+  denyTags(); // default denied before any choice
+  if (gpcDenied()) { write('rejected'); apply('rejected'); return; }
+  var existing = read();
+  if (existing === 'accepted' || existing === 'rejected') apply(existing);
+  else show();
+})();
+</script>
